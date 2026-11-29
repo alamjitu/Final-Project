@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.demo.controller.AdminDashboardController"
+            prefHeight="650.0" prefWidth="900.0">
+    <top>
+        <HBox spacing="15" alignment="CENTER_LEFT" style="-fx-background-color: #333; -fx-padding: 10;">
+            <Label fx:id="welcomeLabel" text="Welcome" style="-fx-text-fill: white; -fx-font-size: 14px;"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Logout" onAction="#logoutButtonOA"/>
+        </HBox>
+    </top>
+    <left>
+        <VBox spacing="8" style="-fx-background-color: #555; -fx-padding: 12;" prefWidth="200">
+            <Label text="ADMIN MENU" style="-fx-text-fill: white; -fx-font-weight: bold;"/>
+            <Separator/>
+            <Button text="Manage Academy Info" onAction="#showAcademyInfo" prefWidth="180"/>
+            <Button text="Manage Departments" onAction="#showDepartments" prefWidth="180"/>
+            <Button text="Manage Staff" onAction="#showStaff" prefWidth="180"/>
+            <Button text="Manage User Accounts" onAction="#showUsers" prefWidth="180"/>
+        </VBox>
+    </left>
+    <center>
+        <StackPane fx:id="contentPane"/>
+    </center>
+</BorderPane>

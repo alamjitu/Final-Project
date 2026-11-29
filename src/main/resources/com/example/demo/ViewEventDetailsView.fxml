@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.demo.controller.ViewEventDetailsController" style="-fx-padding: 20;">
+    <Label text="View Event Details" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <HBox spacing="8">
+        <Label text="Search / Filter:"/>
+        <TextField fx:id="filterTF" prefWidth="250" promptText="search by id, name, category..."/>
+        <Button text="Clear Filter" onAction="#clearFilterOA"/>
+    </HBox>
+
+    <TableView fx:id="tableView" prefHeight="250">
+        <columns>
+            <TableColumn fx:id="idTC" text="ID" prefWidth="70"/>
+            <TableColumn fx:id="nameTC" text="Name" prefWidth="130"/>
+            <TableColumn fx:id="categoryTC" text="Category" prefWidth="100"/>
+            <TableColumn fx:id="dateTC" text="Date" prefWidth="100"/>
+            <TableColumn fx:id="timeTC" text="Time" prefWidth="80"/>
+            <TableColumn fx:id="venueTC" text="Venue" prefWidth="100"/>
+        </columns>
+    </TableView>
+
+    <Label text="Details of selected event:"/>
+    <TextArea fx:id="detailsTA" prefHeight="100" editable="false" wrapText="true"/>
+</VBox>

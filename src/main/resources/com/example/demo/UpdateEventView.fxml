@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.demo.controller.UpdateEventController" style="-fx-padding: 20;">
+    <Label text="Update Event Information" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Select Event:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <ComboBox fx:id="selectEventCB" prefWidth="200" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+        <Label text="Event Name:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <TextField fx:id="eventNameTF" prefWidth="200" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+        <Label text="Event Date:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <DatePicker fx:id="eventDateDP" prefWidth="200" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+
+        <Label text="Event Time:" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+        <TextField fx:id="eventTimeTF" prefWidth="200" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+
+        <Label text="Description:" GridPane.columnIndex="0" GridPane.rowIndex="4"/>
+        <TextArea fx:id="descriptionTA" prefHeight="50" prefWidth="350" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+    </GridPane>
+
+    <HBox spacing="10">
+        <Button text="Update Event" onAction="#updateButtonOA"/>
+        <Button text="Clear" onAction="#clearButtonOA"/>
+    </HBox>
+
+    <HBox spacing="8">
+        <Label text="Filter:"/>
+        <TextField fx:id="filterTF" prefWidth="220" promptText="type to filter..."/>
+    </HBox>
+
+    <TableView fx:id="tableView" prefHeight="200">
+        <columns>
+            <TableColumn fx:id="idTC" text="ID" prefWidth="70"/>
+            <TableColumn fx:id="nameTC" text="Name" prefWidth="130"/>
+            <TableColumn fx:id="dateTC" text="Date" prefWidth="100"/>
+            <TableColumn fx:id="timeTC" text="Time" prefWidth="80"/>
+            <TableColumn fx:id="descTC" text="Description" prefWidth="250"/>
+        </columns>
+    </TableView>
+</VBox>
